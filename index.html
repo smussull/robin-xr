@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <title>Petirrojo · realidad mixta</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <meta name="theme-color" content="#101214" />
+  <style>html,body{color:#f2ede4;background:#101214;height:100%;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow:hidden}canvas{display:block}#overlay{text-align:center;background:radial-gradient(at 50% 40%,#2b2420 0%,#101214 70%);flex-direction:column;justify-content:center;align-items:center;gap:22px;padding:24px;display:flex;position:fixed;inset:0}#overlay h1{letter-spacing:.01em;margin:0;font-size:clamp(32px,6vw,56px);font-weight:600}#overlay h1 span{color:#e8763a}#overlay p{color:#cfc6b8;max-width:520px;margin:0;font-size:17px;line-height:1.5}.progress{background:#ffffff1f;border-radius:2px;width:260px;height:4px;overflow:hidden}#bar{background:#e8763a;width:0;height:100%;transition:width .2s}button{font:inherit;cursor:pointer;color:#1a130e;background:#e8763a;border:0;border-radius:999px;padding:16px 34px;font-size:19px;font-weight:600}button.secondary{color:#f2ede4;background:0 0;border:1px solid #ffffff40;padding:12px 26px;font-size:16px;font-weight:500}#hud{white-space:pre;pointer-events:none;background:#000a;border-radius:6px;padding:8px 10px;font:12px/1.45 ui-monospace,Menlo,monospace;position:fixed;top:10px;left:10px}#help{pointer-events:none;background:#000a;border-radius:6px;padding:8px 10px;font:12px/1.5 ui-monospace,Menlo,monospace;position:fixed;bottom:10px;left:10px}#offline{color:#fff6;min-height:1em;font-size:13px}#offline.ok{color:#9fd9a8}.credit{color:#fff5;font-size:11px;position:fixed;bottom:10px;right:14px}</style>
+  <script type="module" crossorigin src="./assets/index-DYljV5VR.js"></script>
+</head>
+<body>
+  <div id="overlay">
+    <h1>Petirrojo <span>·</span> Erithacus rubecula</h1>
+    <p id="status">Cargando el petirrojo…</p>
+    <div class="progress"><div id="bar"></div></div>
+    <button id="enterXR" style="display:none">Entrar en realidad mixta</button>
+    <button id="enterDesk" class="secondary" style="display:none">Modo escritorio (prueba)</button>
+    <div id="offline"></div>
+  </div>
+  <div id="hud" style="display:none"></div>
+  <div id="help" style="display:none">arrastrar: mirar · WASD: moverse · H: palma (on/off) · B: mano baja · V: saludar · X: V con las dos manos ✌️✌️ · Z: pistola · Espacio: disparar · C: aplaudir · N: acariciar rata · R: coger/lanzar bola · 1: manotazo a la rata · F: comida · M: mover mano · Q/E: girar mano · L: inclinar mano · K: acariciar · J: empujar · P: señalar (centro) · G: confianza · I: rival · O: pareja · U: rata · Y: rata amiga · T: x4</div>
+  <div class="credit">Modelos 3D: "Eurasian Robin" y "Black Rat" de Nestaeric (CC BY 4.0)</div>
+</body>
+</html>
